@@ -1,6 +1,7 @@
 # workoutapp
 
-A new Flutter project.
+A new Flutter project. You can get it: https://wwbgr.lanzoum.com/iY0433uwun0j
+密码:ek9j
 
 ## Getting Started
 
